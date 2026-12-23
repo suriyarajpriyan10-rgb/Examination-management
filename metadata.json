@@ -1,0 +1,6 @@
+{
+  "name": "AI Examination Management Assistant",
+  "description": "An AI-powered examination lifecycle platform for scheduling, question banks, paper generation, result processing, analytics, and hall ticket management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

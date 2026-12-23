@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TCH-101",
+    "name": "Prof. Elena Vance",
+    "email": "teacher@dataalcott.edu",
+    "department": "Computer Science",
+    "designation": "Associate Professor",
+    "specialization": "Machine Learning & NLP",
+    "phone": "+91 98401 11220"
+  },
+  {
+    "id": "TCH-102",
+    "name": "Dr. Rajesh Nair",
+    "email": "rajesh.nair@dataalcott.edu",
+    "department": "AI & Data Science",
+    "designation": "Professor & HOD",
+    "specialization": "Deep Learning & Computer Vision",
+    "phone": "+91 98401 22331"
+  },
+  {
+    "id": "TCH-103",
+    "name": "Ms. Kavitha Subramanian",
+    "email": "kavitha.s@dataalcott.edu",
+    "department": "Information Technology",
+    "designation": "Assistant Professor",
+    "specialization": "Database Systems & Cloud Computing",
+    "phone": "+91 98401 33442"
+  },
+  {
+    "id": "TCH-104",
+    "name": "Dr. Marcus Chen",
+    "email": "marcus.chen@dataalcott.edu",
+    "department": "Computer Science",
+    "designation": "Professor",
+    "specialization": "Algorithms & Software Architecture",
+    "phone": "+91 98401 44553"
+  }
+]

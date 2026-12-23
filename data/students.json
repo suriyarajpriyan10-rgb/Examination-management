@@ -1,0 +1,122 @@
+[
+  {
+    "id": "DAS017656",
+    "fullName": "Suriya Raj Priyan V",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "A",
+    "email": "student@dataalcott.edu",
+    "phone": "+91 97890 10001",
+    "seatNumber": "A-101"
+  },
+  {
+    "id": "DAS017657",
+    "fullName": "Meera Sundaram",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "A",
+    "email": "meera.s@dataalcott.edu",
+    "phone": "+91 97890 10002",
+    "seatNumber": "A-102"
+  },
+  {
+    "id": "DAS017658",
+    "fullName": "Aarav Sharma",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "A",
+    "email": "aarav.sharma@dataalcott.edu",
+    "phone": "+91 97890 10003",
+    "seatNumber": "A-103"
+  },
+  {
+    "id": "DAS017659",
+    "fullName": "Divya Bharathi R",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "A",
+    "email": "divya.r@dataalcott.edu",
+    "phone": "+91 97890 10004",
+    "seatNumber": "A-104"
+  },
+  {
+    "id": "DAS017660",
+    "fullName": "Rohan Deshmukh",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "B",
+    "email": "rohan.d@dataalcott.edu",
+    "phone": "+91 97890 10005",
+    "seatNumber": "B-201"
+  },
+  {
+    "id": "DAS017661",
+    "fullName": "Nandini Iyer",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "B",
+    "email": "nandini.i@dataalcott.edu",
+    "phone": "+91 97890 10006",
+    "seatNumber": "B-202"
+  },
+  {
+    "id": "DAS017662",
+    "fullName": "Vikramaditya Menon",
+    "department": "Computer Science",
+    "semester": 5,
+    "section": "A",
+    "email": "vikram.m@dataalcott.edu",
+    "phone": "+91 97890 10007",
+    "seatNumber": "C-301"
+  },
+  {
+    "id": "DAS017663",
+    "fullName": "Priya Dharshini K",
+    "department": "Computer Science",
+    "semester": 5,
+    "section": "A",
+    "email": "priya.k@dataalcott.edu",
+    "phone": "+91 97890 10008",
+    "seatNumber": "C-302"
+  },
+  {
+    "id": "DAS017664",
+    "fullName": "Karthik Rajendran",
+    "department": "Computer Science",
+    "semester": 5,
+    "section": "A",
+    "email": "karthik.r@dataalcott.edu",
+    "phone": "+91 97890 10009",
+    "seatNumber": "C-303"
+  },
+  {
+    "id": "DAS017665",
+    "fullName": "Anjali Verma",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "A",
+    "email": "anjali.v@dataalcott.edu",
+    "phone": "+91 97890 10010",
+    "seatNumber": "A-105"
+  },
+  {
+    "id": "DAS017666",
+    "fullName": "Siddharth Bose",
+    "department": "Computer Science",
+    "semester": 5,
+    "section": "B",
+    "email": "siddharth.b@dataalcott.edu",
+    "phone": "+91 97890 10011",
+    "seatNumber": "D-401"
+  },
+  {
+    "id": "DAS017667",
+    "fullName": "Harini Narayanan",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "section": "B",
+    "email": "harini.n@dataalcott.edu",
+    "phone": "+91 97890 10012",
+    "seatNumber": "B-203"
+  }
+]

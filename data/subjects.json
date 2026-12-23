@@ -1,0 +1,47 @@
+[
+  {
+    "id": "SUB-1",
+    "code": "AI302",
+    "name": "Machine Learning Fundamentals",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "credits": 4,
+    "teacherId": "TCH-101"
+  },
+  {
+    "id": "SUB-2",
+    "code": "CS301",
+    "name": "Data Structures & Algorithms",
+    "department": "Computer Science",
+    "semester": 5,
+    "credits": 4,
+    "teacherId": "TCH-104"
+  },
+  {
+    "id": "SUB-3",
+    "code": "DS303",
+    "name": "Database Management Systems",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "credits": 3,
+    "teacherId": "TCH-103"
+  },
+  {
+    "id": "SUB-4",
+    "code": "CS304",
+    "name": "Natural Language Processing",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "credits": 4,
+    "teacherId": "TCH-101"
+  },
+  {
+    "id": "SUB-5",
+    "code": "SE305",
+    "name": "Software Engineering",
+    "department": "Computer Science",
+    "semester": 5,
+    "credits": 3,
+    "teacherId": "TCH-104"
+  }
+]

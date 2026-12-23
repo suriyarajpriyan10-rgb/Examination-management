@@ -1,0 +1,124 @@
+[
+  {
+    "id": "PPR-301",
+    "title": "Machine Learning Fundamentals — Practice Set A",
+    "subjectCode": "AI302",
+    "subjectName": "Machine Learning Fundamentals",
+    "department": "AI & Data Science",
+    "semester": 5,
+    "totalMarks": 29,
+    "actualMarks": 29,
+    "durationMinutes": 120,
+    "distribution": {
+      "easy": 30,
+      "medium": 50,
+      "hard": 20
+    },
+    "instructions": "Answer all questions cleanly. State assumptions explicitly for numerical and design problems.",
+    "questions": [
+      {
+        "id": "Q-1001",
+        "subjectCode": "AI302",
+        "topic": "Supervised Learning",
+        "text": "Which evaluation metric is most reliable for an imbalanced binary classification dataset where false negatives are costly?",
+        "type": "Multiple Choice",
+        "options": [
+          "Overall Accuracy",
+          "Recall / F1-Score",
+          "Mean Squared Error",
+          "R-Squared"
+        ],
+        "difficulty": "Easy",
+        "marks": 2,
+        "correctAnswer": "Recall / F1-Score",
+        "explanation": "Accuracy can be misleading on imbalanced classes; recall directly tracks missed positive cases.",
+        "bloomsLevel": "Remember",
+        "source": "bank",
+        "reviewed": true,
+        "createdAt": "2026-12-01T10:00:00.000Z"
+      },
+      {
+        "id": "Q-1002",
+        "subjectCode": "AI302",
+        "topic": "Supervised Learning",
+        "text": "Regularization (L1 or L2) increases model variance to prevent underfitting on small datasets.",
+        "type": "True / False",
+        "options": [
+          "True",
+          "False"
+        ],
+        "difficulty": "Easy",
+        "marks": 2,
+        "correctAnswer": "False",
+        "explanation": "Regularization reduces variance (penalizes large weights) to mitigate overfitting.",
+        "bloomsLevel": "Understand",
+        "source": "bank",
+        "reviewed": true,
+        "createdAt": "2026-12-01T10:00:00.000Z"
+      },
+      {
+        "id": "Q-1003",
+        "subjectCode": "AI302",
+        "topic": "Model Evaluation",
+        "text": "Define the bias-variance tradeoff and explain how cross-validation helps diagnose high variance.",
+        "type": "Short Answer",
+        "difficulty": "Medium",
+        "marks": 5,
+        "correctAnswer": "Bias is error from overly simplistic assumptions; variance is sensitivity to training noise. K-fold cross-validation compares training and validation error across folds to spot overfitting.",
+        "explanation": "Balanced models minimize total expected generalization error.",
+        "bloomsLevel": "Understand",
+        "source": "bank",
+        "reviewed": true,
+        "createdAt": "2026-12-01T10:00:00.000Z"
+      },
+      {
+        "id": "Q-1004",
+        "subjectCode": "AI302",
+        "topic": "Neural Networks",
+        "text": "Explain why vanishing gradients occur in deep sigmoid networks and describe two architectural remedies.",
+        "type": "Short Answer",
+        "difficulty": "Medium",
+        "marks": 5,
+        "correctAnswer": "Sigmoid derivatives peak at 0.25, causing gradients to shrink exponentially during backpropagation. Remedies include ReLU activations, residual skip connections, and batch normalization.",
+        "explanation": "ReLU maintains unit gradient for positive inputs, stabilizing deep gradient flow.",
+        "bloomsLevel": "Understand",
+        "source": "bank",
+        "reviewed": true,
+        "createdAt": "2026-12-01T10:00:00.000Z"
+      },
+      {
+        "id": "Q-1005",
+        "subjectCode": "AI302",
+        "topic": "Decision Trees",
+        "text": "Calculate the Gini impurity for a node containing 6 positive samples and 4 negative samples.",
+        "type": "Short Answer",
+        "difficulty": "Medium",
+        "marks": 5,
+        "correctAnswer": "Gini = 1 - (0.6^2 + 0.4^2) = 1 - (0.36 + 0.16) = 0.48.",
+        "explanation": "Gini impurity measures the probability of misclassifying a randomly chosen element.",
+        "bloomsLevel": "Apply",
+        "source": "bank",
+        "reviewed": true,
+        "createdAt": "2026-12-01T10:00:00.000Z"
+      },
+      {
+        "id": "Q-1006",
+        "subjectCode": "AI302",
+        "topic": "Optimization",
+        "text": "Compare Batch Gradient Descent, Stochastic Gradient Descent, and Mini-Batch Gradient Descent in terms of convergence stability and memory usage.",
+        "type": "Long Answer",
+        "difficulty": "Hard",
+        "marks": 10,
+        "correctAnswer": "Batch GD uses all samples for stable but slow updates; SGD updates per sample with noisy paths and low memory; Mini-Batch balances vectorized GPU efficiency with moderate noise.",
+        "explanation": "Mini-batch size is a key hyperparameter influencing generalization and throughput.",
+        "bloomsLevel": "Analyze",
+        "source": "bank",
+        "reviewed": true,
+        "createdAt": "2026-12-01T10:00:00.000Z"
+      }
+    ],
+    "createdBy": "Prof. Elena Vance",
+    "createdAt": "2026-12-10T09:30:00.000Z",
+    "status": "Approved"
+  }
+]
